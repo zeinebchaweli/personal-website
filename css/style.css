@@ -282,6 +282,12 @@ footer h3, footer a {
     margin: 10px 0px 10px 0px;
   }
 
+  .photo {
+    width: 100%;
+    height: auto;
+    margin-right: 0px;
+  }
+
   aside {
     width: 92%;
     margin-top: 15px;
