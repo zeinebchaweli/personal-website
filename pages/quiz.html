@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Quiz - [Your Name]</title>
+  <link href="../css/style.css" rel="stylesheet" type="text/css"/>
+  <script type="text/javascript" src="../js/quiz.js"></script>
+</head>
+<body>
+
+  <!-- Page header: logo + title of the website -->
+  <header>
+    <img src="../images/logo.png" alt="Website logo" width="70" height="70"/>
+    <h1>Quiz</h1>
+    <p>Test your knowledge of web programming</p>
+  </header>
+
+  <!-- Navigation menu (the same on every page) -->
+  <nav>
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="internships.html">Internships</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html" class="current">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="testimonial.html">Testimonial</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>12 questions about HTML, CSS and JavaScript</h2>
+    <p>
+      Choose one answer for questions 1 to 11. In question 12, there are <strong>several</strong> correct answers.
+      Then click on <em>Submit</em> to get your score and the correct answers.
+    </p>
+
+    <form name="quiz" onreset="clearColours()">
+      <fieldset id="question1">
+        <legend>Question 1</legend>
+        <p>What does HTML stand for?</p>
+        <input type="radio" name="q1" value="0" id="q1_0"/> <label for="q1_0">HyperText Mark-up Language</label><br/>
+        <input type="radio" name="q1" value="1" id="q1_1"/> <label for="q1_1">High Transfer Machine Language</label><br/>
+        <input type="radio" name="q1" value="2" id="q1_2"/> <label for="q1_2">Home Tool Mark-up Language</label><br/>
+      </fieldset>
+
+      <fieldset id="question2">
+        <legend>Question 2</legend>
+        <p>Which tag contains the main navigation links?</p>
+        <input type="radio" name="q2" value="0" id="q2_0"/> <label for="q2_0">&lt;footer&gt;</label><br/>
+        <input type="radio" name="q2" value="1" id="q2_1"/> <label for="q2_1">&lt;nav&gt;</label><br/>
+        <input type="radio" name="q2" value="2" id="q2_2"/> <label for="q2_2">&lt;aside&gt;</label><br/>
+      </fieldset>
+
+      <fieldset id="question3">
+        <legend>Question 3</legend>
+        <p>Which tag makes a line break?</p>
+        <input type="radio" name="q3" value="0" id="q3_0"/> <label for="q3_0">&lt;br/&gt;</label><br/>
+        <input type="radio" name="q3" value="1" id="q3_1"/> <label for="q3_1">&lt;p&gt;</label><br/>
+        <input type="radio" name="q3" value="2" id="q3_2"/> <label for="q3_2">&lt;h1&gt;</label><br/>
+      </fieldset>
+
+      <fieldset id="question4">
+        <legend>Question 4</legend>
+        <p>Which attribute gives the destination of a link?</p>
+        <input type="radio" name="q4" value="0" id="q4_0"/> <label for="q4_0">src</label><br/>
+        <input type="radio" name="q4" value="1" id="q4_1"/> <label for="q4_1">alt</label><br/>
+        <input type="radio" name="q4" value="2" id="q4_2"/> <label for="q4_2">href</label><br/>
+      </fieldset>
+
+      <fieldset id="question5">
+        <legend>Question 5</legend>
+        <p>Which tag defines a row in a table?</p>
+        <input type="radio" name="q5" value="0" id="q5_0"/> <label for="q5_0">&lt;td&gt;</label><br/>
+        <input type="radio" name="q5" value="1" id="q5_1"/> <label for="q5_1">&lt;tr&gt;</label><br/>
+        <input type="radio" name="q5" value="2" id="q5_2"/> <label for="q5_2">&lt;th&gt;</label><br/>
+      </fieldset>
+
+      <fieldset id="question6">
+        <legend>Question 6</legend>
+        <p>What is the most recommended place to write CSS?</p>
+        <input type="radio" name="q6" value="0" id="q6_0"/> <label for="q6_0">In the style attribute of a tag</label><br/>
+        <input type="radio" name="q6" value="1" id="q6_1"/> <label for="q6_1">In the &lt;head&gt; of the page</label><br/>
+        <input type="radio" name="q6" value="2" id="q6_2"/> <label for="q6_2">In an external .css file</label><br/>
+      </fieldset>
+
+      <fieldset id="question7">
+        <legend>Question 7</legend>
+        <p>How do you select the elements with class="style1" in CSS?</p>
+        <input type="radio" name="q7" value="0" id="q7_0"/> <label for="q7_0">.style1</label><br/>
+        <input type="radio" name="q7" value="1" id="q7_1"/> <label for="q7_1">#style1</label><br/>
+        <input type="radio" name="q7" value="2" id="q7_2"/> <label for="q7_2">*style1</label><br/>
+      </fieldset>
+
+      <fieldset id="question8">
+        <legend>Question 8</legend>
+        <p>Which CSS property changes the colour of the text?</p>
+        <input type="radio" name="q8" value="0" id="q8_0"/> <label for="q8_0">background-color</label><br/>
+        <input type="radio" name="q8" value="1" id="q8_1"/> <label for="q8_1">color</label><br/>
+        <input type="radio" name="q8" value="2" id="q8_2"/> <label for="q8_2">font-style</label><br/>
+      </fieldset>
+
+      <fieldset id="question9">
+        <legend>Question 9</legend>
+        <p>Which CSS property defines the space between the border and the content?</p>
+        <input type="radio" name="q9" value="0" id="q9_0"/> <label for="q9_0">margin</label><br/>
+        <input type="radio" name="q9" value="1" id="q9_1"/> <label for="q9_1">border-width</label><br/>
+        <input type="radio" name="q9" value="2" id="q9_2"/> <label for="q9_2">padding</label><br/>
+      </fieldset>
+
+      <fieldset id="question10">
+        <legend>Question 10</legend>
+        <p>Which JavaScript method opens a box with an input field?</p>
+        <input type="radio" name="q10" value="0" id="q10_0"/> <label for="q10_0">alert()</label><br/>
+        <input type="radio" name="q10" value="1" id="q10_1"/> <label for="q10_1">prompt()</label><br/>
+        <input type="radio" name="q10" value="2" id="q10_2"/> <label for="q10_2">confirm()</label><br/>
+      </fieldset>
+
+      <fieldset id="question11">
+        <legend>Question 11</legend>
+        <p>What is the index of the first element of a JavaScript array?</p>
+        <input type="radio" name="q11" value="0" id="q11_0"/> <label for="q11_0">0</label><br/>
+        <input type="radio" name="q11" value="1" id="q11_1"/> <label for="q11_1">1</label><br/>
+        <input type="radio" name="q11" value="2" id="q11_2"/> <label for="q11_2">-1</label><br/>
+      </fieldset>
+
+      <fieldset id="question12">
+        <legend>Question 12</legend>
+        <p>Which of these are semantic tags? (several answers)</p>
+        <input type="checkbox" name="q12" value="0" id="q12_0"/> <label for="q12_0">&lt;header&gt;</label><br/>
+        <input type="checkbox" name="q12" value="1" id="q12_1"/> <label for="q12_1">&lt;article&gt;</label><br/>
+        <input type="checkbox" name="q12" value="2" id="q12_2"/> <label for="q12_2">&lt;div&gt;</label><br/>
+        <input type="checkbox" name="q12" value="3" id="q12_3"/> <label for="q12_3">&lt;footer&gt;</label><br/>
+      </fieldset>
+
+      <input type="button" value="Submit" onclick="correctQuiz()"/>
+      <input type="reset" value="Start again"/>
+
+      <h3>Your result</h3>
+      <p>
+        <label for="score">Your score:</label>
+        <input type="text" name="score" id="score" size="10" readonly/>
+        <input type="text" name="message" id="message" size="40" readonly/>
+      </p>
+      <p>
+        <label for="corrections">List of the correct answers:</label><br/>
+        <textarea name="corrections" id="corrections" rows="14" cols="70" readonly placeholder="The correct answers appear here after you submit the quiz."></textarea>
+      </p>
+    </form>
+  </section>
+
+  <!-- Page footer (the same on every page) -->
+  <footer>
+    <div>
+      <h3>This website</h3>
+      <p>Web Programming 1 project, academic year 2026-2027</p>
+    </div>
+    <div>
+      <h3>Author</h3>
+      <p>[Your Name], 1st year CE at IIT</p>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <p><a href="contact.html">Contact me</a> | <a href="http://www.iit.tn/" target="_blank">IIT</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Home - [Your Name]</title>
+  <link href="css/style.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+
+  <!-- Page header: logo + title of the website -->
+  <header>
+    <img src="images/logo.png" alt="Website logo" width="70" height="70"/>
+    <h1>[Your Name]</h1>
+    <p>Computer Engineering student at IIT</p>
+  </header>
+
+  <!-- Navigation menu (the same on every page) -->
+  <nav>
+    <ul>
+        <li><a href="index.html" class="current">Home</a></li>
+        <li><a href="pages/education.html">Education</a></li>
+        <li><a href="pages/skills.html">Skills</a></li>
+        <li><a href="pages/internships.html">Internships</a></li>
+        <li><a href="pages/events.html">Events</a></li>
+        <li><a href="pages/courses.html">Courses</a></li>
+        <li><a href="pages/passions.html">Passions</a></li>
+        <li><a href="pages/quiz.html">Quiz</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+        <li><a href="pages/testimonial.html">Testimonial</a></li>
+    </ul>
+  </nav>
+
+  <!-- Biography + profile photo -->
+  <section>
+    <h2>Welcome to my personal website</h2>
+    <article>
+      <h3>About me</h3>
+      <p>
+        <img src="images/profile.png" alt="My profile photo" width="180" height="180" class="photo"/>
+        Hello! My name is <strong>[Your Name]</strong>. I am [age] years old and I live in [your city].
+        I am a <em>1st year Computer Engineering</em> student at
+        <a href="http://www.iit.tn/" target="_blank">IIT</a>.
+      </p>
+      <p>
+        I chose computer engineering because [your reason]. Later, I would like to work as [your dream job].
+      </p>
+      <p>
+        I built this website for the <mark>Web Programming 1</mark> course with the three languages
+        we studied: HTML5, CSS3 and JavaScript.
+      </p>
+    </article>
+    <aside>
+      <h3>Follow me</h3>
+      <p class="social">
+        <a href="https://www.linkedin.com/" target="_blank" title="LinkedIn"><img src="images/linkedin.png" alt="LinkedIn" width="42" height="42"/></a>
+        <a href="https://github.com/" target="_blank" title="GitHub"><img src="images/github.png" alt="GitHub" width="42" height="42"/></a>
+        <a href="https://www.facebook.com/" target="_blank" title="Facebook"><img src="images/facebook.png" alt="Facebook" width="42" height="42"/></a>
+        <a href="https://www.instagram.com/" target="_blank" title="Instagram"><img src="images/instagram.png" alt="Instagram" width="42" height="42"/></a>
+      </p>
+      <h3>Page colour</h3>
+      <p>Choose the background of the page:</p>
+      <input type="button" id="btnLight" value="Light"/>
+      <input type="button" id="btnBlue" value="Blue"/>
+      <input type="button" id="btnDark" value="Dark"/>
+    </aside>
+  </section>
+
+  <!-- What the visitor can find on the website -->
+  <section>
+    <h2>Discover my website</h2>
+    <article>
+      <h3>Where to start?</h3>
+      <ul>
+        <li><a href="pages/education.html">My education</a>: my degrees and my school years</li>
+        <li><a href="pages/skills.html">My IT skills</a>: languages, tools and methods</li>
+        <li><a href="pages/passions.html">My passions</a>: what I like outside of class</li>
+        <li><a href="pages/quiz.html">The quiz</a>: 12 questions to test your web knowledge</li>
+      </ul>
+      <input type="button" value="Say hello" onclick="sayHello()"/>
+    </article>
+    <aside>
+      <h3>A tour in video</h3>
+      <video width="260" height="163" poster="images/poster.jpg" controls="controls">
+        <source src="video/tour.mp4" type="video/mp4"/>
+      </video>
+    </aside>
+  </section>
+  <!-- Placed at the end of the body: the buttons must exist before the script looks for them -->
+  <script type="text/javascript" src="js/home.js"></script>
+
+  <!-- Page footer (the same on every page) -->
+  <footer>
+    <div>
+      <h3>This website</h3>
+      <p>Web Programming 1 project, academic year 2026-2027</p>
+    </div>
+    <div>
+      <h3>Author</h3>
+      <p>[Your Name], 1st year CE at IIT</p>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <p><a href="pages/contact.html">Contact me</a> | <a href="http://www.iit.tn/" target="_blank">IIT</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

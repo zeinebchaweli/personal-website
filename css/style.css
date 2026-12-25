@@ -1,0 +1,294 @@
+/* Style sheet used by all the pages of the website */
+
+/* ---------- General ---------- */
+* {
+  margin: 0px;
+}
+
+body {
+  background-color: #EAF1F4;
+  color: #22333B;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 15px;
+  line-height: 160%;
+}
+
+p, ul, ol {
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  color: #14505C;
+  font-size: 1.5em;
+  line-height: 130%;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #F2A541;
+}
+
+h3 {
+  color: #1B6B7A;
+  font-size: 1.1em;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: #14697A;
+}
+
+a:hover {
+  color: #B3541E;
+  text-decoration: none;
+}
+
+a:active {
+  color: red;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-image: linear-gradient(to right, #0F3D47, #1F7A8C);
+  color: white;
+  padding: 25px 5% 25px 5%;
+  overflow: hidden;
+}
+
+header img {
+  float: left;
+  margin-right: 20px;
+}
+
+header h1 {
+  font-size: 2em;
+  line-height: 130%;
+  text-shadow: 2px 2px 4px black;
+}
+
+header p {
+  margin: 0px;
+}
+
+/* ---------- Navigation menu ---------- */
+nav {
+  background-color: #22333B;
+  overflow: hidden;
+  padding: 0px 4% 0px 4%;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
+}
+
+nav li {
+  float: left;
+  width: 10%;
+  text-align: center;
+  line-height: 46px;
+}
+
+nav a {
+  color: white;
+  font-size: 0.85em;
+  text-decoration: none;
+  padding: 6px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #F2A541;
+  color: #22333B;
+}
+
+/* Link of the page we are on */
+.current {
+  background-color: #F2A541;
+  color: #22333B;
+  font-weight: bold;
+}
+
+/* ---------- Sections ---------- */
+section {
+  background-color: white;
+  width: 84%;
+  max-width: 1050px;
+  margin: 25px auto 25px auto;
+  padding: 25px 3% 25px 3%;
+  border-radius: 10px;
+  box-shadow: 2px 2px 8px #B8C7CC;
+  overflow: hidden;
+}
+
+/* article on the left, aside on the right */
+article {
+  float: left;
+  width: 64%;
+}
+
+aside {
+  float: right;
+  width: 26%;
+  padding: 2%;
+  background-color: #F3F8F9;
+  border-left: 4px solid #1F7A8C;
+}
+
+/* ---------- Images ---------- */
+.photo {
+  float: left;
+  margin: 5px 20px 10px 0px;
+  border-radius: 20px 0px;
+}
+
+.social img {
+  border-radius: 21px;
+}
+
+.social img:hover {
+  box-shadow: 0px 0px 8px #14505C;
+}
+
+figure {
+  float: left;
+  width: 30%;
+  margin: 10px 1.5% 10px 1.5%;
+  text-align: center;
+}
+
+figure img, video {
+  width: 100%;
+  margin-top: 8px;
+  height: auto;
+  border-radius: 10px;
+}
+
+figcaption {
+  font-style: italic;
+  padding: 8px;
+}
+
+/* ---------- Tables ---------- */
+table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+}
+
+caption {
+  caption-side: bottom;
+  font-style: italic;
+  padding: 8px;
+}
+
+th, td {
+  border: 1px solid #B8C7CC;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #1B6B7A;
+  color: white;
+}
+
+tr:hover {
+  background-color: #F3F8F9;
+}
+
+/* ---------- Forms ---------- */
+fieldset {
+  min-width: 0px;
+  border: 1px solid #B8C7CC;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 18px;
+}
+
+legend {
+  color: #14505C;
+  font-weight: bold;
+  padding: 0px 8px 0px 8px;
+}
+
+input, select, textarea {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 0.95em;
+  max-width: 90%;
+  margin: 4px 0px 8px 0px;
+  padding: 6px;
+  border: 1px solid #7C959D;
+  border-radius: 5px;
+}
+
+input:focus, textarea:focus, select:focus {
+  background-color: #FFF8EC;
+}
+
+/* Buttons: selected with their type attribute */
+input[type="button"], input[type="submit"], input[type="reset"] {
+  background-color: #1B6B7A;
+  color: white;
+  border: none;
+  padding: 9px 16px 9px 16px;
+  cursor: pointer;
+}
+
+input[type="button"]:hover, input[type="submit"]:hover, input[type="reset"]:hover {
+  background-color: #0F3D47;
+}
+
+#score, #message {
+  font-weight: bold;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #22333B;
+  color: white;
+  padding: 20px 5% 20px 5%;
+  overflow: hidden;
+  font-size: 0.85em;
+}
+
+footer div {
+  float: left;
+  width: 33%;
+}
+
+footer h3, footer a {
+  color: #F2A541;
+}
+
+/* ---------- Medium screens (tablets) ---------- */
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+  nav li {
+    width: 20%;
+  }
+}
+
+/* ---------- Small screens (phones) ---------- */
+@media only screen and (max-width: 600px) {
+  nav li {
+    width: 50%;
+  }
+
+  article, figure, footer div {
+    width: 100%;
+  }
+
+  figure {
+    margin: 10px 0px 10px 0px;
+  }
+
+  aside {
+    width: 92%;
+    margin-top: 15px;
+  }
+
+  td, th {
+    padding: 5px;
+    font-size: 0.8em;
+  }
+}

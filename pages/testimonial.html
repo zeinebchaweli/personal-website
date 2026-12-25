@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Testimonial about IIT - [Your Name]</title>
+  <link href="../css/style.css" rel="stylesheet" type="text/css"/>
+  <script type="text/javascript" src="../js/testimonial.js"></script>
+</head>
+<body>
+
+  <!-- Page header: logo + title of the website -->
+  <header>
+    <img src="../images/logo.png" alt="Website logo" width="70" height="70"/>
+    <h1>Testimonial about IIT</h1>
+    <p>My experience as a student at IIT</p>
+  </header>
+
+  <!-- Navigation menu (the same on every page) -->
+  <nav>
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="internships.html">Internships</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="testimonial.html" class="current">Testimonial</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>My testimonial</h2>
+    <article>
+      <p>
+        <img src="../images/iit.png" alt="Photo of IIT" width="240" height="160" class="photo"/>
+        I joined IIT in [year] because [your reason]. What I like the most is [what you like].
+      </p>
+      <p>[Describe a good memory: a course, a project, a club or an event.]</p>
+      <p>I would recommend IIT to a student who [your advice].</p>
+      <p><em>[Your Name], 1st year CE</em></p>
+    </article>
+    <aside>
+      <h3>About IIT</h3>
+      <p>Visit the official website of the school:</p>
+      <p><a href="http://www.iit.tn/" target="_blank">www.iit.tn</a></p>
+    </aside>
+  </section>
+
+  <section>
+    <h2>And you, what do you think of IIT?</h2>
+    <form name="opinion">
+      <fieldset>
+        <legend>Write your testimonial</legend>
+        <label for="visitor">Your name:</label><br/>
+        <input type="text" name="visitor" id="visitor" size="35"/><br/>
+        <label for="rating">Your rating, from 1 to 5:</label><br/>
+        <input type="number" name="rating" id="rating" min="1" max="5" step="1" value="5"/><br/>
+        <label for="comment">Your opinion:</label><br/>
+        <textarea name="comment" id="comment" rows="4" cols="60"></textarea><br/>
+        <input type="button" value="Show my testimonial" onclick="showTestimonial()"/>
+      </fieldset>
+      <p>
+        <label for="preview">Your testimonial (it is only displayed here, it is not saved):</label><br/>
+        <textarea name="preview" id="preview" rows="4" cols="60" readonly></textarea>
+      </p>
+    </form>
+  </section>
+
+  <!-- Page footer (the same on every page) -->
+  <footer>
+    <div>
+      <h3>This website</h3>
+      <p>Web Programming 1 project, academic year 2026-2027</p>
+    </div>
+    <div>
+      <h3>Author</h3>
+      <p>[Your Name], 1st year CE at IIT</p>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <p><a href="contact.html">Contact me</a> | <a href="http://www.iit.tn/" target="_blank">IIT</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
